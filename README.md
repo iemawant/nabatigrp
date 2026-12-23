@@ -1,4 +1,4 @@
-# 🌱 NABATI | Modern Greenhouse Solutions
+# 🌱 NABATI | Greenhouse Solutions & Coffee
 
 <p align="center">
   <strong>Engineering smarter agriculture for Oman.</strong><br/>
@@ -15,13 +15,22 @@
 
 ## ✨ Project Overview
 
-**NABATI** is an Oman-based business brand founded by Eng. Nabati and Eng. Shahrokhi Moghaddam. The group aims to introduce modern, resource-conscious greenhouse solutions adapted to Oman's challenging climate.
+**NABATI** is an Oman-based business group founded by Eng. Nabati and Eng. Shahrokhi Moghaddam. The group is developing two distinct business fields:
 
-The initial initiative is to establish a **model modern greenhouse** that demonstrates the group's engineering approach and technologies to farmers, potential partners, investors, and relevant authorities in Oman.
+1. **NABATI Greenhouse** — modern greenhouse engineering and controlled-environment agriculture in Oman.
+2. **NABATI COFFEE** — sourcing coffee from Ecuador, importing it into Oman, roasting and premium-packaging it locally, then exporting to international markets, with a particular focus on Europe.
 
-From this foundation, NABATI plans to provide greenhouse customers with either a complete turnkey solution or selected specialist services.
+These fields have different customers, supply chains, operating requirements, regulatory considerations, and marketing journeys. Their relationship under the group's legal and brand structure must be confirmed. The information below describes the announced business direction; it does not imply that all facilities, permits, supply contracts, or export operations are already active.
 
-## 🌿 What NABATI Aims to Deliver
+### NABATI Greenhouse
+
+The initial initiative is to establish a **model modern greenhouse** that demonstrates the group's engineering approach and technologies to farmers, potential partners, investors, and relevant authorities in Oman. NABATI plans to provide greenhouse customers with either a complete turnkey solution or selected specialist services.
+
+### NABATI COFFEE
+
+The announced coffee model is to source coffee from Ecuador, bring it into Oman, roast it, premium-package the finished product, and export it to global markets, especially Europe. Product specifications, sourcing partners, roasting capacity, packaging formats, target countries, and regulatory readiness remain to be confirmed.
+
+## 🌿 NABATI Greenhouse | What It Aims to Deliver
 
 - **Greenhouse engineering:** design, construction, installation, and commissioning.
 - **Controlled cultivation:** hydroponic and aeroponic growing solutions, selected according to crop and project requirements.
@@ -30,6 +39,16 @@ From this foundation, NABATI plans to provide greenhouse customers with either a
 - **Cultivation analysis:** guidance on growing media, nutrients, and crop conditions.
 - **Materials & inputs:** project-specific growing media, fertilizers, seeds, and supplements, subject to the confirmed supply model.
 - **Support & training:** maintenance, troubleshooting, after-sales service, and operator training.
+
+## ☕ NABATI COFFEE | Announced Business Model
+
+- **Origin & sourcing:** coffee sourced from Ecuador; specific farms, regions, varieties, processing methods, and supplier arrangements are to be documented.
+- **Import:** green coffee or the confirmed product format is intended to be imported into Oman, subject to the applicable import and food-safety requirements.
+- **Roasting in Oman:** roasting is planned to take place in Oman; facility, equipment, production capacity, roast profiles, and operational status require confirmation.
+- **Premium packaging:** locally packaged products are planned; SKUs, weights, packaging materials, shelf-life, labeling, and design are not yet confirmed.
+- **International export:** target markets include international destinations, with a particular focus on Europe. Target countries, importers, distribution channels, and market-specific compliance must be established.
+
+The Ecuadorian origin of the coffee beans must be distinguished clearly from the location of roasting and packaging in Oman. Origin, processing, certification, quality, and export claims must be supported by traceable documentation and checked against destination-market rules.
 
 ## 🎯 Core Value Proposition
 
@@ -43,28 +62,37 @@ From this foundation, NABATI plans to provide greenhouse customers with either a
 
 ## 👥 Primary Audiences
 
+**Greenhouse:**
 - Farmers and agricultural businesses in Oman
 - Investors and potential project partners
 - Relevant public-sector and institutional stakeholders
 
-## 🧭 Website Project: What We Plan to Build
+**NABATI COFFEE:**
+- Coffee importers and distributors, especially in Europe
+- Specialty coffee retailers, cafés, hotels, and hospitality buyers
+- Wholesale and potential private-label customers, if approved
+- Direct consumers, if a D2C channel is selected
 
-The website will be NABATI's digital business platform: it should explain the offering clearly, establish trust through real engineering evidence, and convert visitors into qualified enquiries.
+## 🧭 Digital Presence & Brand Architecture
 
-### Proposed website sections
+The group's digital presence must serve two distinct customer journeys. A group-level corporate presence may introduce both fields, while specialist destinations or clearly separated sections should serve greenhouse customers and coffee buyers independently. The final architecture depends on confirmation of legal structure, brand ownership, naming, and go-to-market strategy.
 
-| Section | Purpose |
+A single undifferentiated website is not assumed. The greenhouse audience needs engineering, project, service, and support information; coffee buyers need origin, product, roasting, quality, packaging, wholesale, and export information.
+
+### Proposed digital destinations
+
+| Destination / section | Purpose |
 |---|---|
-| Home | Explain NABATI's promise and guide visitors to an enquiry |
-| About | Introduce the company, founders, team, and verified partners |
-| Greenhouse Solutions | Present the integrated greenhouse approach |
-| Cooling & Control | Explain the cooling concept, sensors, and central control |
-| Cultivation | Introduce hydroponics, aeroponics, and crop analysis |
-| Services & Packages | Show turnkey and standalone service options |
-| Projects | Document the model greenhouse and future installations |
-| Support & Training | Explain after-sales support, maintenance, and training |
-| Insights | Publish reviewed technical and educational content |
-| Contact | Capture consultation, project, visit, and partnership requests |
+| Group / About NABATI | Explain the group, its business fields, and verified legal/brand relationships |
+| Greenhouse Solutions | Present integrated greenhouse design, construction, and controlled cultivation |
+| Cooling & Control | Explain cooling, sensors, and central control using approved evidence |
+| Cultivation & Services | Introduce hydroponics, aeroponics, crop analysis, packages, and standalone services |
+| Projects & Support | Document the model greenhouse, training, maintenance, and after-sales support |
+| NABATI COFFEE | Present the coffee brand, Ecuadorian origin, roasting in Oman, and premium packaging |
+| Coffee Products | Show approved SKUs, roast profiles, pack sizes, and product specifications |
+| Quality & Traceability | Explain sourcing, batch records, quality controls, and verified certifications |
+| Wholesale & Export | Capture importer, distributor, hospitality, and trade enquiries |
+| Contact | Route each enquiry to the correct business field and responsible team |
 
 **Initial language direction:** English and Arabic, subject to client approval. Additional languages can be considered if they serve a clear audience need.
 
@@ -78,13 +106,14 @@ The website will be NABATI's digital business platform: it should explain the of
 
 ## 📁 Repository Guide
 
-- [Business Discovery & Website Brief (FA)](./NABATI_Business_Discovery_and_Website_Brief_FA.md) — the detailed Persian record of the discovery meeting, business analysis, service model, value propositions, website structure, open questions, and recommended next steps.
+- [Business Discovery & Website Brief (FA)](./NABATI_Business_Discovery_and_Website_Brief_FA.md) — the detailed Persian discovery and planning document for both NABATI Greenhouse and NABATI COFFEE, including business models, customer groups, website requirements, open questions, and evidence needed before public claims.
 
 ## ⚠️ Project Principles
 
 - Treat meeting notes as initial inputs, not independently verified technical specifications.
 - Confirm the legal relationship with specialist partner companies before describing them as subsidiaries.
-- Validate cooling performance, water and energy savings, solar contribution, and year-round production claims before publication.
+- Validate greenhouse cooling performance, water and energy savings, solar contribution, and year-round production claims before publication.
+- For NABATI COFFEE, verify bean origin, supplier documentation, import and food-business permissions, roasting and packaging operations, product quality, labeling, and destination-market export requirements before making public claims.
 - Distinguish the model greenhouse's actual status from planned or conceptual work.
 - Use real project photography, engineering diagrams, credentials, and measured results wherever available.
 - Keep the website focused on clear customer value and qualified enquiries.
@@ -93,19 +122,25 @@ The website will be NABATI's digital business platform: it should explain the of
 
 ---
 
-## 🇮🇷 معرفی پروژه نباتی
+## 🇮🇷 معرفی گروه نباتی و حوزه‌های کسب‌وکار
 
 <div dir="rtl" align="right">
 
 <p align="center"><strong>🌱 مهندسی کشاورزی هوشمند برای شرایط عمان</strong></p>
 
-**نباتی (NABATI)** یک برند و مجموعه فعال در کشور عمان است که با مشارکت آقای مهندس نباتی و آقای مهندس شاهرخی مقدم شکل گرفته است. هدف این مجموعه، ارائه راهکارهای مدرن گلخانه‌ای و کشت کنترل‌شده، متناسب با شرایط اقلیمی و محدودیت‌های منابع در عمان است.
+**گروه نباتی (NABATI)** مجموعه‌ای فعال در عمان است که با مشارکت آقای مهندس نباتی و آقای مهندس شاهرخی مقدم شکل گرفته و دو حوزهٔ کسب‌وکار متمایز را دنبال می‌کند:
+
+۱. **NABATI Greenhouse:** راهکارهای گلخانهٔ مدرن و کشت کنترل‌شده در عمان.
+
+۲. **NABATI COFFEE:** تأمین قهوه از اکوادور، واردات به عمان، رُست و بسته‌بندی پریمیوم در عمان و صادرات به بازارهای بین‌المللی، به‌ویژه اروپا.
+
+این دو حوزه از نظر مشتری، زنجیرهٔ تأمین، عملیات و الزامات قانونی متفاوت‌اند. ساختار حقوقی و رابطهٔ دقیق برندهای تخصصی با شرکت مادر باید از مدیریت تأیید شود. معرفی برنامهٔ کسب‌وکار به‌معنای فعال‌بودن تمام عملیات یا اخذ مجوزها نیست.
 
 نقطه شروع این مسیر، طراحی و راه‌اندازی یک **گلخانه مدرن نمونه** است؛ پروژه‌ای که قرار است توان مهندسی، فناوری‌ها و شیوه عملکرد نباتی را به کشاورزان، سرمایه‌گذاران، شرکای تجاری و مسئولان مرتبط نشان دهد.
 
 پس از آن، نباتی قصد دارد خدمات خود را در قالب اجرای کامل گلخانه یا ارائه خدمات تخصصی و مستقل به مشتریان عرضه کند.
 
-## 🌿 نباتی چه خدماتی ارائه می‌کند؟
+## 🌿 حوزهٔ اول: NABATI Greenhouse
 
 - **مهندسی گلخانه:** طراحی، ساخت، نصب، اجرا و راه‌اندازی گلخانه.
 - **کشت کنترل‌شده:** راهکارهای کشت هیدروپونیک و ایروپونیک، متناسب با نوع محصول و نیاز پروژه.
@@ -115,7 +150,32 @@ The website will be NABATI's digital business platform: it should explain the of
 - **مواد اولیه و نهاده‌ها:** بستر کشت، کود، بذر و مکمل‌های متناسب با پروژه؛ بر اساس مدل تأمین نهایی شرکت.
 - **پشتیبانی و آموزش:** سرویس و نگهداری، عیب‌یابی، خدمات پس از فروش و آموزش بهره‌برداران.
 
-## 🎯 ارزش پیشنهادی نباتی
+## ☕ حوزهٔ دوم: NABATI COFFEE
+
+مدل کسب‌وکار اعلام‌شده برای برند **NABATI COFFEE** شامل تأمین دانهٔ قهوه از اکوادور، واردات به عمان، انجام رُست در عمان، بسته‌بندی پریمیوم و صادرات محصول به بازارهای جهانی با تمرکز ویژه بر اروپا است.
+
+### زنجیرهٔ ارزش برنامه‌ریزی‌شده
+
+- **تأمین و منشأ:** تهیهٔ قهوه از اکوادور؛ منطقه، مزرعه، تأمین‌کننده، گونه و روش فرآوری باید مستند شوند.
+- **واردات به عمان:** ورود محموله با رعایت الزامات گمرکی، بهداشتی و غذایی عمان.
+- **رُست در عمان:** انجام عملیات رُست؛ محل، تجهیزات، ظرفیت و وضعیت عملیاتی نیازمند تأیید است.
+- **بسته‌بندی پریمیوم:** طراحی و بسته‌بندی محصول؛ نوع بسته، وزن‌ها، مواد، برچسب و ماندگاری باید تعیین شوند.
+- **صادرات:** عرضه به بازارهای بین‌المللی، به‌ویژه اروپا؛ کشورهای هدف، واردکننده، کانال توزیع و انطباق قانونی باید مشخص شوند.
+
+**تمایز مهم در پیام برند:** منشأ دانه اکوادور است و رُست و بسته‌بندی طبق برنامه در عمان انجام می‌شود. از عباراتی که مبدأ دانه را با محل فرآوری اشتباه بگیرند خودداری شود.
+
+### مخاطبان بالقوه
+
+- واردکنندگان و توزیع‌کنندگان قهوه، به‌ویژه در اروپا
+- کافه‌ها، هتل‌ها، رستوران‌ها و خریداران عمده
+- فروشگاه‌های تخصصی و خرده‌فروشان آنلاین
+- مشتریان Private Label، در صورت تصویب این خدمت
+
+### اطلاعاتی که باید پیش از معرفی محصول تأیید شوند
+
+نوع و مشخصات دانه، تأمین‌کننده و اسناد مبدأ، ظرفیت و محل رُست، پروفایل‌های رُست، کنترل کیفیت، SKU و وزن بسته‌ها، مشخصات مواد بسته‌بندی، برچسب‌گذاری، مجوزهای عمان، الزامات کشورهای مقصد، قیمت، حداقل سفارش و کانال‌های فروش.
+
+## 🎯 ارزش پیشنهادی گروه نباتی
 
 ۱. **کیفیت مهندسی:** طراحی یکپارچه و بهره‌گیری از تخصص فنی در بخش‌های مختلف گلخانه.
 
@@ -129,30 +189,29 @@ The website will be NABATI's digital business platform: it should explain the of
 
 > هرگونه عدد مربوط به عملکرد، میزان صرفه‌جویی یا برتری نسبت به راهکارهای دیگر، تنها پس از دریافت و بررسی مستندات فنی منتشر خواهد شد.
 
-## 👥 مخاطبان اصلی
+## 👥 مخاطبان هر حوزه
 
-- کشاورزان و کسب‌وکارهای کشاورزی در عمان
-- سرمایه‌گذاران و شرکای بالقوه تجاری و فنی
-- نهادها و سازمان‌های دولتی و مرتبط با توسعه کشاورزی
+**گلخانه:** کشاورزان و کسب‌وکارهای کشاورزی در عمان، سرمایه‌گذاران، شرکای فنی و نهادهای مرتبط.
 
-## 🧭 پروژه وب‌سایت نباتی
+**قهوه:** واردکنندگان و توزیع‌کنندگان، کافه‌ها و هتل‌ها، خریداران عمده، خرده‌فروشان تخصصی و در صورت انتخاب مدل فروش مستقیم، مصرف‌کنندگان نهایی.
 
-وب‌سایت قرار است پایگاه دیجیتال معرفی و توسعه کسب‌وکار نباتی باشد؛ وب‌سایتی که خدمات و فناوری‌ها را شفاف توضیح دهد، با شواهد واقعی اعتماد ایجاد کند و بازدیدکنندگان را به درخواست مشاوره و همکاری هدایت کند.
+## 🧭 حضور دیجیتال و معماری برند
 
-### ساختار پیشنهادی وب‌سایت
+حضور دیجیتال گروه باید دو مسیر مستقل برای مخاطبان گلخانه و قهوه فراهم کند. می‌توان یک وب‌سایت شرکتی برای معرفی گروه داشت و برای هر حوزه بخش یا وب‌سایت تخصصی مستقل طراحی کرد. انتخاب نهایی به ساختار حقوقی، مالکیت برندها و استراتژی ورود به بازار بستگی دارد.
 
-| صفحه | هدف |
+مخاطب خدمات گلخانه به اطلاعات مهندسی، پروژه، اجرا و پشتیبانی نیاز دارد؛ خریدار قهوه به منشأ، محصول، رُست، کیفیت، بسته‌بندی، عمده‌فروشی و صادرات. ادغام بدون تفکیک این مسیرها توصیه نمی‌شود.
+
+### ساختار پیشنهادی مسیرهای دیجیتال
+
+| بخش | هدف |
 |---|---|
-| صفحه اصلی | معرفی نباتی، ارزش پیشنهادی و هدایت مخاطب به ارتباط |
-| درباره ما | معرفی شرکت، بنیان‌گذاران، تیم و شرکای تأییدشده |
-| راهکارهای گلخانه مدرن | معرفی راهکار یکپارچه طراحی و اجرای گلخانه |
-| سیستم کولینگ و کنترل | توضیح فناوری خنک‌سازی، سنسورها و کنترل مرکزی |
-| کشت و آنالیز | معرفی هیدروپونیک، ایروپونیک و تحلیل تخصصی کشت |
-| خدمات و پکیج‌ها | معرفی فول‌پکیج و خدمات قابل سفارش به‌صورت مستقل |
-| پروژه‌ها | معرفی گلخانه نمونه و پروژه‌های اجرایی آینده |
-| پشتیبانی و آموزش | شرح خدمات پس از فروش، نگهداری و آموزش |
-| مقالات و دانشنامه | انتشار محتوای تخصصی و آموزشی بازبینی‌شده |
-| تماس با ما | دریافت درخواست مشاوره، اجرای پروژه، بازدید و همکاری |
+| معرفی گروه NABATI | معرفی گروه و رابطهٔ تأییدشدهٔ حوزه‌ها و برندها |
+| NABATI Greenhouse | معرفی راهکارهای گلخانه، کولینگ، کشت، خدمات و پروژه‌ها |
+| NABATI COFFEE | معرفی برند قهوه، منشأ اکوادور، رُست و بسته‌بندی در عمان |
+| محصولات قهوه | معرفی SKUها، پروفایل رُست، وزن و مشخصات تأییدشده |
+| کیفیت و رهگیری | توضیح کنترل کیفیت، منشأ، سوابق بچ و گواهی‌های معتبر |
+| عمده‌فروشی و صادرات | دریافت درخواست واردکنندگان، توزیع‌کنندگان و مشتریان تجاری |
+| تماس و همکاری | هدایت درخواست هر حوزه به مسئول مربوطه |
 
 **زبان‌های پیشنهادی وب‌سایت:** انگلیسی و عربی به‌عنوان زبان‌های اصلی بازار هدف؛ نهایی‌شدن زبان‌ها با تأیید کارفرما انجام می‌شود.
 
@@ -170,13 +229,15 @@ The website will be NABATI's digital business platform: it should explain the of
 
 ## 📁 راهنمای مخزن
 
-- [سند شناخت کسب‌وکار و بریف وب‌سایت (فارسی)](./NABATI_Business_Discovery_and_Website_Brief_FA.md) — شامل شرح جلسه نیازسنجی، تحلیل کسب‌وکار، مدل خدمات، ارزش‌های پیشنهادی، ساختار وب‌سایت، پرسش‌های باز و پیشنهادهای اجرایی.
+- [سند شناخت کسب‌وکار و بریف وب‌سایت (فارسی)](./NABATI_Business_Discovery_and_Website_Brief_FA.md) — شامل تحلیل تفصیلی دو حوزهٔ NABATI Greenhouse و NABATI COFFEE، مدل کسب‌وکار، نیازمندی‌های وب‌سایت، پرسش‌های باز و پیشنهادهای اجرایی.
 
 ## ⚠️ اصول پیشبرد پروژه
 
 - اطلاعات جلسه، ورودی اولیه شناخت کسب‌وکار هستند و نباید بدون بررسی به‌عنوان مشخصات فنی قطعی منتشر شوند.
 - پیش از معرفی شرکت‌های تخصصی به‌عنوان زیرمجموعه، رابطه حقوقی و تجاری آن‌ها تأیید شود.
 - عملکرد سیستم کولینگ، میزان صرفه‌جویی آب و انرژی، سهم انرژی خورشیدی و امکان تولید در تمام طول سال باید مستند شوند.
+- در حوزهٔ NABATI COFFEE، منشأ دانه، اسناد تأمین، مجوزهای واردات و فرآوری، کنترل کیفیت، مشخصات بسته‌بندی و الزامات صادرات هر کشور باید پیش از ادعا یا عرضه تأیید شوند.
+- منشأ دانهٔ قهوه (اکوادور) را از محل رُست و بسته‌بندی (عمان) به‌روشنی تفکیک کنید؛ هیچ گواهی یا انطباق بازار مقصد را بدون مدرک مفروض نگیرید.
 - وضعیت واقعی گلخانه نمونه از طرح‌ها و برنامه‌های آتی تفکیک شود.
 - تا حد امکان از تصاویر واقعی پروژه، نقشه‌های فنی، سوابق معتبر و نتایج اندازه‌گیری‌شده استفاده شود.
 - تمرکز وب‌سایت بر توضیح ارزش واقعی برای مشتری و دریافت درخواست‌های واجد شرایط باشد.
